@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 588" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<title>Heatmap of how much warmer or colder each month of each decade was than its 1781-2010 average</title>
+<rect width="960" height="588" fill="#ffffff"/>
+<text x="30.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Each decade's months compared with their 1781–2010 average</text>
+<text x="30.0" y="54.0" font-size="13" fill="#666666" text-anchor="start">Red: warmer than usual for that month; blue: colder. The seasonal cycle is taken out, so decades can be compared.</text>
+<text x="123.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Jan</text>
+<text x="163.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Feb</text>
+<text x="203.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Mar</text>
+<text x="243.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Apr</text>
+<text x="283.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">May</text>
+<text x="323.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Jun</text>
+<text x="363.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Jul</text>
+<text x="403.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Aug</text>
+<text x="443.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Sep</text>
+<text x="483.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Oct</text>
+<text x="523.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Nov</text>
+<text x="563.0" y="118.0" font-size="11" fill="#666666" text-anchor="middle">Dec</text>
+<text x="617.0" y="118.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">Year</text>
+<text x="94.0" y="140.0" font-size="11" fill="#666666" text-anchor="end">1781–1790</text>
+<rect x="104" y="128" width="38" height="16" fill="#e6c1bd"><title>1781–1790 Jan: +0.57 °C</title></rect>
+<rect x="144" y="128" width="38" height="16" fill="#c3d1e4"><title>1781–1790 Feb: -0.50 °C</title></rect>
+<rect x="184" y="128" width="38" height="16" fill="#7b9dce"><title>1781–1790 Mar: -1.36 °C</title></rect>
+<rect x="224" y="128" width="38" height="16" fill="#cdd7e6"><title>1781–1790 Apr: -0.39 °C</title></rect>
+<rect x="264" y="128" width="38" height="16" fill="#e4b7b3"><title>1781–1790 May: +0.69 °C</title></rect>
+<rect x="304" y="128" width="38" height="16" fill="#e6c1bd"><title>1781–1790 Jun: +0.57 °C</title></rect>
+<rect x="344" y="128" width="38" height="16" fill="#e8eaed"><title>1781–1790 Jul: -0.08 °C</title></rect>
+<rect x="384" y="128" width="38" height="16" fill="#dbe1ea"><title>1781–1790 Aug: -0.23 °C</title></rect>
+<rect x="424" y="128" width="38" height="16" fill="#ead0ce"><title>1781–1790 Sep: +0.38 °C</title></rect>
+<rect x="464" y="128" width="38" height="16" fill="#7b9dce"><title>1781–1790 Oct: -1.36 °C</title></rect>
+<rect x="504" y="128" width="38" height="16" fill="#799ccd"><title>1781–1790 Nov: -1.38 °C</title></rect>
+<rect x="544" y="128" width="38" height="16" fill="#a9bedc"><title>1781–1790 Dec: -0.81 °C</title></rect>
+<rect x="598" y="128" width="38" height="16" fill="#d3dbe8"><title>1781–1790 whole year: -0.32 °C</title></rect>
+<text x="94.0" y="158.0" font-size="11" fill="#666666" text-anchor="end">1791–1800</text>
+<rect x="104" y="146" width="38" height="16" fill="#e2b2ad"><title>1791–1800 Jan: +0.76 °C</title></rect>
+<rect x="144" y="146" width="38" height="16" fill="#dc9d98"><title>1791–1800 Feb: +1.01 °C</title></rect>
+<rect x="184" y="146" width="38" height="16" fill="#ecdfdd"><title>1791–1800 Mar: +0.20 °C</title></rect>
+<rect x="224" y="146" width="38" height="16" fill="#bb403f"><title>1791–1800 Apr: +2.10 °C</title></rect>
+<rect x="264" y="146" width="38" height="16" fill="#e6bfbb"><title>1791–1800 May: +0.59 °C</title></rect>
+<rect x="304" y="146" width="38" height="16" fill="#e1e5eb"><title>1791–1800 Jun: -0.16 °C</title></rect>
+<rect x="344" y="146" width="38" height="16" fill="#e8c7c4"><title>1791–1800 Jul: +0.49 °C</title></rect>
+<rect x="384" y="146" width="38" height="16" fill="#dc9d97"><title>1791–1800 Aug: +1.02 °C</title></rect>
+<rect x="424" y="146" width="38" height="16" fill="#ecdedc"><title>1791–1800 Sep: +0.21 °C</title></rect>
+<rect x="464" y="146" width="38" height="16" fill="#e7c3c0"><title>1791–1800 Oct: +0.54 °C</title></rect>
+<rect x="504" y="146" width="38" height="16" fill="#ebd9d7"><title>1791–1800 Nov: +0.27 °C</title></rect>
+<rect x="544" y="146" width="38" height="16" fill="#eaebee"><title>1791–1800 Dec: -0.06 °C</title></rect>
+<rect x="598" y="146" width="38" height="16" fill="#e6c0bc"><title>1791–1800 whole year: +0.58 °C</title></rect>
+<text x="94.0" y="176.0" font-size="11" fill="#666666" text-anchor="end">1801–1810</text>
+<rect x="104" y="164" width="38" height="16" fill="#e3b6b1"><title>1801–1810 Jan: +0.71 °C</title></rect>
+<rect x="144" y="164" width="38" height="16" fill="#eeeaea"><title>1801–1810 Feb: +0.06 °C</title></rect>
+<rect x="184" y="164" width="38" height="16" fill="#dde2ea"><title>1801–1810 Mar: -0.21 °C</title></rect>
+<rect x="224" y="164" width="38" height="16" fill="#e7eaed"><title>1801–1810 Apr: -0.09 °C</title></rect>
+<rect x="264" y="164" width="38" height="16" fill="#bf4c48"><title>1801–1810 May: +1.98 °C</title></rect>
+<rect x="304" y="164" width="38" height="16" fill="#e7c7c3"><title>1801–1810 Jun: +0.50 °C</title></rect>
+<rect x="344" y="164" width="38" height="16" fill="#e0a8a3"><title>1801–1810 Jul: +0.88 °C</title></rect>
+<rect x="384" y="164" width="38" height="16" fill="#d88e88"><title>1801–1810 Aug: +1.20 °C</title></rect>
+<rect x="424" y="164" width="38" height="16" fill="#e7c5c1"><title>1801–1810 Sep: +0.52 °C</title></rect>
+<rect x="464" y="164" width="38" height="16" fill="#ebd6d4"><title>1801–1810 Oct: +0.31 °C</title></rect>
+<rect x="504" y="164" width="38" height="16" fill="#e6bebb"><title>1801–1810 Nov: +0.60 °C</title></rect>
+<rect x="544" y="164" width="38" height="16" fill="#ecdbd9"><title>1801–1810 Dec: +0.25 °C</title></rect>
+<rect x="598" y="164" width="38" height="16" fill="#e6c2be"><title>1801–1810 whole year: +0.56 °C</title></rect>
+<text x="94.0" y="194.0" font-size="11" fill="#666666" text-anchor="end">1811–1820</text>
+<rect x="104" y="182" width="38" height="16" fill="#82a2d0"><title>1811–1820 Jan: -1.28 °C</title></rect>
+<rect x="144" y="182" width="38" height="16" fill="#e7c7c3"><title>1811–1820 Feb: +0.50 °C</title></rect>
+<rect x="184" y="182" width="38" height="16" fill="#dfe4eb"><title>1811–1820 Mar: -0.18 °C</title></rect>
+<rect x="224" y="182" width="38" height="16" fill="#ebd7d5"><title>1811–1820 Apr: +0.29 °C</title></rect>
+<rect x="264" y="182" width="38" height="16" fill="#ebd5d3"><title>1811–1820 May: +0.32 °C</title></rect>
+<rect x="304" y="182" width="38" height="16" fill="#cbd6e6"><title>1811–1820 Jun: -0.41 °C</title></rect>
+<rect x="344" y="182" width="38" height="16" fill="#a4bada"><title>1811–1820 Jul: -0.87 °C</title></rect>
+<rect x="384" y="182" width="38" height="16" fill="#9eb6d9"><title>1811–1820 Aug: -0.94 °C</title></rect>
+<rect x="424" y="182" width="38" height="16" fill="#bbcbe1"><title>1811–1820 Sep: -0.60 °C</title></rect>
+<rect x="464" y="182" width="38" height="16" fill="#eee8e8"><title>1811–1820 Oct: +0.08 °C</title></rect>
+<rect x="504" y="182" width="38" height="16" fill="#dde2ea"><title>1811–1820 Nov: -0.21 °C</title></rect>
+<rect x="544" y="182" width="38" height="16" fill="#9ab3d7"><title>1811–1820 Dec: -0.99 °C</title></rect>
+<rect x="598" y="182" width="38" height="16" fill="#d0d9e7"><title>1811–1820 whole year: -0.36 °C</title></rect>
+<text x="94.0" y="212.0" font-size="11" fill="#666666" text-anchor="end">1821–1830</text>
+<rect x="104" y="200" width="38" height="16" fill="#5c86c3"><title>1821–1830 Jan: -1.73 °C</title></rect>
+<rect x="144" y="200" width="38" height="16" fill="#dbe1ea"><title>1821–1830 Feb: -0.23 °C</title></rect>
+<rect x="184" y="200" width="38" height="16" fill="#ead4d2"><title>1821–1830 Mar: +0.33 °C</title></rect>
+<rect x="224" y="200" width="38" height="16" fill="#e3b6b1"><title>1821–1830 Apr: +0.71 °C</title></rect>
+<rect x="264" y="200" width="38" height="16" fill="#e8cbc8"><title>1821–1830 May: +0.45 °C</title></rect>
+<rect x="304" y="200" width="38" height="16" fill="#d6dde8"><title>1821–1830 Jun: -0.29 °C</title></rect>
+<rect x="344" y="200" width="38" height="16" fill="#eee6e5"><title>1821–1830 Jul: +0.11 °C</title></rect>
+<rect x="384" y="200" width="38" height="16" fill="#d9e0e9"><title>1821–1830 Aug: -0.25 °C</title></rect>
+<rect x="424" y="200" width="38" height="16" fill="#eee6e5"><title>1821–1830 Sep: +0.11 °C</title></rect>
+<rect x="464" y="200" width="38" height="16" fill="#efefef"><title>1821–1830 Oct: +0.00 °C</title></rect>
+<rect x="504" y="200" width="38" height="16" fill="#dc9d98"><title>1821–1830 Nov: +1.01 °C</title></rect>
+<rect x="544" y="200" width="38" height="16" fill="#e0aaa4"><title>1821–1830 Dec: +0.86 °C</title></rect>
+<rect x="598" y="200" width="38" height="16" fill="#eee8e7"><title>1821–1830 whole year: +0.09 °C</title></rect>
+<text x="94.0" y="230.0" font-size="11" fill="#666666" text-anchor="end">1831–1840</text>
+<rect x="104" y="218" width="38" height="16" fill="#efedec"><title>1831–1840 Jan: +0.03 °C</title></rect>
+<rect x="144" y="218" width="38" height="16" fill="#ebdad8"><title>1831–1840 Feb: +0.26 °C</title></rect>
+<rect x="184" y="218" width="38" height="16" fill="#9ab3d7"><title>1831–1840 Mar: -0.99 °C</title></rect>
+<rect x="224" y="218" width="38" height="16" fill="#80a0cf"><title>1831–1840 Apr: -1.30 °C</title></rect>
+<rect x="264" y="218" width="38" height="16" fill="#e4e8ec"><title>1831–1840 May: -0.12 °C</title></rect>
+<rect x="304" y="218" width="38" height="16" fill="#e3b3af"><title>1831–1840 Jun: +0.74 °C</title></rect>
+<rect x="344" y="218" width="38" height="16" fill="#dfe4eb"><title>1831–1840 Jul: -0.18 °C</title></rect>
+<rect x="384" y="218" width="38" height="16" fill="#d8dfe9"><title>1831–1840 Aug: -0.26 °C</title></rect>
+<rect x="424" y="218" width="38" height="16" fill="#c8d4e5"><title>1831–1840 Sep: -0.45 °C</title></rect>
+<rect x="464" y="218" width="38" height="16" fill="#e1e5eb"><title>1831–1840 Oct: -0.16 °C</title></rect>
+<rect x="504" y="218" width="38" height="16" fill="#e6e9ed"><title>1831–1840 Nov: -0.10 °C</title></rect>
+<rect x="544" y="218" width="38" height="16" fill="#dee3eb"><title>1831–1840 Dec: -0.19 °C</title></rect>
+<rect x="598" y="218" width="38" height="16" fill="#dbe1ea"><title>1831–1840 whole year: -0.23 °C</title></rect>
+<text x="94.0" y="248.0" font-size="11" fill="#666666" text-anchor="end">1841–1850</text>
+<rect x="104" y="236" width="38" height="16" fill="#789bcd"><title>1841–1850 Jan: -1.39 °C</title></rect>
+<rect x="144" y="236" width="38" height="16" fill="#efeeee"><title>1841–1850 Feb: +0.01 °C</title></rect>
+<rect x="184" y="236" width="38" height="16" fill="#b9c9e1"><title>1841–1850 Mar: -0.62 °C</title></rect>
+<rect x="224" y="236" width="38" height="16" fill="#d7dfe9"><title>1841–1850 Apr: -0.27 °C</title></rect>
+<rect x="264" y="236" width="38" height="16" fill="#edeeef"><title>1841–1850 May: -0.02 °C</title></rect>
+<rect x="304" y="236" width="38" height="16" fill="#ede4e3"><title>1841–1850 Jun: +0.13 °C</title></rect>
+<rect x="344" y="236" width="38" height="16" fill="#b5c6df"><title>1841–1850 Jul: -0.67 °C</title></rect>
+<rect x="384" y="236" width="38" height="16" fill="#b7c7e0"><title>1841–1850 Aug: -0.65 °C</title></rect>
+<rect x="424" y="236" width="38" height="16" fill="#b6c7e0"><title>1841–1850 Sep: -0.66 °C</title></rect>
+<rect x="464" y="236" width="38" height="16" fill="#c3d1e4"><title>1841–1850 Oct: -0.50 °C</title></rect>
+<rect x="504" y="236" width="38" height="16" fill="#ede0de"><title>1841–1850 Nov: +0.19 °C</title></rect>
+<rect x="544" y="236" width="38" height="16" fill="#eee8e7"><title>1841–1850 Dec: +0.09 °C</title></rect>
+<rect x="598" y="236" width="38" height="16" fill="#cfd9e7"><title>1841–1850 whole year: -0.36 °C</title></rect>
+<text x="94.0" y="266.0" font-size="11" fill="#666666" text-anchor="end">1851–1860</text>
+<rect x="104" y="254" width="38" height="16" fill="#e0aba6"><title>1851–1860 Jan: +0.84 °C</title></rect>
+<rect x="144" y="254" width="38" height="16" fill="#7397cb"><title>1851–1860 Feb: -1.46 °C</title></rect>
+<rect x="184" y="254" width="38" height="16" fill="#6f94c9"><title>1851–1860 Mar: -1.51 °C</title></rect>
+<rect x="224" y="254" width="38" height="16" fill="#d4dce8"><title>1851–1860 Apr: -0.31 °C</title></rect>
+<rect x="264" y="254" width="38" height="16" fill="#9eb6d9"><title>1851–1860 May: -0.94 °C</title></rect>
+<rect x="304" y="254" width="38" height="16" fill="#e7c4c1"><title>1851–1860 Jun: +0.53 °C</title></rect>
+<rect x="344" y="254" width="38" height="16" fill="#efeeee"><title>1851–1860 Jul: +0.01 °C</title></rect>
+<rect x="384" y="254" width="38" height="16" fill="#ecdedc"><title>1851–1860 Aug: +0.21 °C</title></rect>
+<rect x="424" y="254" width="38" height="16" fill="#c9d4e5"><title>1851–1860 Sep: -0.44 °C</title></rect>
+<rect x="464" y="254" width="38" height="16" fill="#dc9b95"><title>1851–1860 Oct: +1.04 °C</title></rect>
+<rect x="504" y="254" width="38" height="16" fill="#5883c2"><title>1851–1860 Nov: -1.78 °C</title></rect>
+<rect x="544" y="254" width="38" height="16" fill="#bdcce2"><title>1851–1860 Dec: -0.58 °C</title></rect>
+<rect x="598" y="254" width="38" height="16" fill="#cfd9e7"><title>1851–1860 whole year: -0.36 °C</title></rect>
+<text x="94.0" y="284.0" font-size="11" fill="#666666" text-anchor="end">1861–1870</text>
+<rect x="104" y="272" width="38" height="16" fill="#a7bddb"><title>1861–1870 Jan: -0.83 °C</title></rect>
+<rect x="144" y="272" width="38" height="16" fill="#e5bcb8"><title>1861–1870 Feb: +0.63 °C</title></rect>
+<rect x="184" y="272" width="38" height="16" fill="#82a2d0"><title>1861–1870 Mar: -1.27 °C</title></rect>
+<rect x="224" y="272" width="38" height="16" fill="#e9ccc9"><title>1861–1870 Apr: +0.43 °C</title></rect>
+<rect x="264" y="272" width="38" height="16" fill="#dda19b"><title>1861–1870 May: +0.97 °C</title></rect>
+<rect x="304" y="272" width="38" height="16" fill="#cad5e5"><title>1861–1870 Jun: -0.42 °C</title></rect>
+<rect x="344" y="272" width="38" height="16" fill="#edeeef"><title>1861–1870 Jul: -0.02 °C</title></rect>
+<rect x="384" y="272" width="38" height="16" fill="#c3d0e3"><title>1861–1870 Aug: -0.51 °C</title></rect>
+<rect x="424" y="272" width="38" height="16" fill="#ebd5d3"><title>1861–1870 Sep: +0.32 °C</title></rect>
+<rect x="464" y="272" width="38" height="16" fill="#c1cfe3"><title>1861–1870 Oct: -0.53 °C</title></rect>
+<rect x="504" y="272" width="38" height="16" fill="#98b2d7"><title>1861–1870 Nov: -1.01 °C</title></rect>
+<rect x="544" y="272" width="38" height="16" fill="#abbfdc"><title>1861–1870 Dec: -0.79 °C</title></rect>
+<rect x="598" y="272" width="38" height="16" fill="#d9e0e9"><title>1861–1870 whole year: -0.25 °C</title></rect>
+<text x="94.0" y="302.0" font-size="11" fill="#666666" text-anchor="end">1871–1880</text>
+<rect x="104" y="290" width="38" height="16" fill="#e7eaed"><title>1871–1880 Jan: -0.09 °C</title></rect>
+<rect x="144" y="290" width="38" height="16" fill="#ede4e3"><title>1871–1880 Feb: +0.14 °C</title></rect>
+<rect x="184" y="290" width="38" height="16" fill="#dae0ea"><title>1871–1880 Mar: -0.24 °C</title></rect>
+<rect x="224" y="290" width="38" height="16" fill="#d6dee9"><title>1871–1880 Apr: -0.28 °C</title></rect>
+<rect x="264" y="290" width="38" height="16" fill="#1a59ad"><title>1871–1880 May: -2.47 °C</title></rect>
+<rect x="304" y="290" width="38" height="16" fill="#d6dde8"><title>1871–1880 Jun: -0.29 °C</title></rect>
+<rect x="344" y="290" width="38" height="16" fill="#e8eaed"><title>1871–1880 Jul: -0.08 °C</title></rect>
+<rect x="384" y="290" width="38" height="16" fill="#efefef"><title>1871–1880 Aug: +0.00 °C</title></rect>
+<rect x="424" y="290" width="38" height="16" fill="#d6dee9"><title>1871–1880 Sep: -0.28 °C</title></rect>
+<rect x="464" y="290" width="38" height="16" fill="#aec1dd"><title>1871–1880 Oct: -0.75 °C</title></rect>
+<rect x="504" y="290" width="38" height="16" fill="#688fc7"><title>1871–1880 Nov: -1.59 °C</title></rect>
+<rect x="544" y="290" width="38" height="16" fill="#8aa8d2"><title>1871–1880 Dec: -1.18 °C</title></rect>
+<rect x="598" y="290" width="38" height="16" fill="#bccbe1"><title>1871–1880 whole year: -0.59 °C</title></rect>
+<text x="94.0" y="320.0" font-size="11" fill="#666666" text-anchor="end">1881–1890</text>
+<rect x="104" y="308" width="38" height="16" fill="#d6dde8"><title>1881–1890 Jan: -0.29 °C</title></rect>
+<rect x="144" y="308" width="38" height="16" fill="#a9bedc"><title>1881–1890 Feb: -0.81 °C</title></rect>
+<rect x="184" y="308" width="38" height="16" fill="#98b2d7"><title>1881–1890 Mar: -1.01 °C</title></rect>
+<rect x="224" y="308" width="38" height="16" fill="#b7c8e0"><title>1881–1890 Apr: -0.64 °C</title></rect>
+<rect x="264" y="308" width="38" height="16" fill="#dee3eb"><title>1881–1890 May: -0.19 °C</title></rect>
+<rect x="304" y="308" width="38" height="16" fill="#b7c7e0"><title>1881–1890 Jun: -0.65 °C</title></rect>
+<rect x="344" y="308" width="38" height="16" fill="#e7eaed"><title>1881–1890 Jul: -0.09 °C</title></rect>
+<rect x="384" y="308" width="38" height="16" fill="#bfcee2"><title>1881–1890 Aug: -0.55 °C</title></rect>
+<rect x="424" y="308" width="38" height="16" fill="#bdcce2"><title>1881–1890 Sep: -0.58 °C</title></rect>
+<rect x="464" y="308" width="38" height="16" fill="#4c7abd"><title>1881–1890 Oct: -1.93 °C</title></rect>
+<rect x="504" y="308" width="38" height="16" fill="#ebecee"><title>1881–1890 Nov: -0.05 °C</title></rect>
+<rect x="544" y="308" width="38" height="16" fill="#96b0d6"><title>1881–1890 Dec: -1.04 °C</title></rect>
+<rect x="598" y="308" width="38" height="16" fill="#b7c7e0"><title>1881–1890 whole year: -0.65 °C</title></rect>
+<text x="94.0" y="338.0" font-size="11" fill="#666666" text-anchor="end">1891–1900</text>
+<rect x="104" y="326" width="38" height="16" fill="#88a6d2"><title>1891–1900 Jan: -1.20 °C</title></rect>
+<rect x="144" y="326" width="38" height="16" fill="#e4e8ec"><title>1891–1900 Feb: -0.12 °C</title></rect>
+<rect x="184" y="326" width="38" height="16" fill="#e3e6ec"><title>1891–1900 Mar: -0.14 °C</title></rect>
+<rect x="224" y="326" width="38" height="16" fill="#e4e7ec"><title>1891–1900 Apr: -0.13 °C</title></rect>
+<rect x="264" y="326" width="38" height="16" fill="#7498cb"><title>1891–1900 May: -1.44 °C</title></rect>
+<rect x="304" y="326" width="38" height="16" fill="#e5e8ed"><title>1891–1900 Jun: -0.11 °C</title></rect>
+<rect x="344" y="326" width="38" height="16" fill="#d9e0e9"><title>1891–1900 Jul: -0.25 °C</title></rect>
+<rect x="384" y="326" width="38" height="16" fill="#ede0df"><title>1891–1900 Aug: +0.18 °C</title></rect>
+<rect x="424" y="326" width="38" height="16" fill="#e8c7c4"><title>1891–1900 Sep: +0.49 °C</title></rect>
+<rect x="464" y="326" width="38" height="16" fill="#ead2cf"><title>1891–1900 Oct: +0.36 °C</title></rect>
+<rect x="504" y="326" width="38" height="16" fill="#e5bab6"><title>1891–1900 Nov: +0.65 °C</title></rect>
+<rect x="544" y="326" width="38" height="16" fill="#e1e5eb"><title>1891–1900 Dec: -0.16 °C</title></rect>
+<rect x="598" y="326" width="38" height="16" fill="#e1e6ec"><title>1891–1900 whole year: -0.15 °C</title></rect>
+<text x="94.0" y="356.0" font-size="11" fill="#666666" text-anchor="end">1901–1910</text>
+<rect x="104" y="344" width="38" height="16" fill="#e2e6ec"><title>1901–1910 Jan: -0.15 °C</title></rect>
+<rect x="144" y="344" width="38" height="16" fill="#82a2d0"><title>1901–1910 Feb: -1.27 °C</title></rect>
+<rect x="184" y="344" width="38" height="16" fill="#d9e0e9"><title>1901–1910 Mar: -0.25 °C</title></rect>
+<rect x="224" y="344" width="38" height="16" fill="#aabedc"><title>1901–1910 Apr: -0.80 °C</title></rect>
+<rect x="264" y="344" width="38" height="16" fill="#bdcce2"><title>1901–1910 May: -0.58 °C</title></rect>
+<rect x="304" y="344" width="38" height="16" fill="#e2e6ec"><title>1901–1910 Jun: -0.15 °C</title></rect>
+<rect x="344" y="344" width="38" height="16" fill="#d3dbe8"><title>1901–1910 Jul: -0.32 °C</title></rect>
+<rect x="384" y="344" width="38" height="16" fill="#d2dbe8"><title>1901–1910 Aug: -0.33 °C</title></rect>
+<rect x="424" y="344" width="38" height="16" fill="#a4bada"><title>1901–1910 Sep: -0.87 °C</title></rect>
+<rect x="464" y="344" width="38" height="16" fill="#efeceb"><title>1901–1910 Oct: +0.04 °C</title></rect>
+<rect x="504" y="344" width="38" height="16" fill="#a1b8da"><title>1901–1910 Nov: -0.90 °C</title></rect>
+<rect x="544" y="344" width="38" height="16" fill="#ede5e4"><title>1901–1910 Dec: +0.12 °C</title></rect>
+<rect x="598" y="344" width="38" height="16" fill="#c8d3e5"><title>1901–1910 whole year: -0.45 °C</title></rect>
+<text x="94.0" y="374.0" font-size="11" fill="#666666" text-anchor="end">1911–1920</text>
+<rect x="104" y="362" width="38" height="16" fill="#ede5e4"><title>1911–1920 Jan: +0.12 °C</title></rect>
+<rect x="144" y="362" width="38" height="16" fill="#db9993"><title>1911–1920 Feb: +1.07 °C</title></rect>
+<rect x="184" y="362" width="38" height="16" fill="#dc9b95"><title>1911–1920 Mar: +1.04 °C</title></rect>
+<rect x="224" y="362" width="38" height="16" fill="#b0c3de"><title>1911–1920 Apr: -0.73 °C</title></rect>
+<rect x="264" y="362" width="38" height="16" fill="#ead0ce"><title>1911–1920 May: +0.38 °C</title></rect>
+<rect x="304" y="362" width="38" height="16" fill="#b2c4de"><title>1911–1920 Jun: -0.71 °C</title></rect>
+<rect x="344" y="362" width="38" height="16" fill="#91add5"><title>1911–1920 Jul: -1.09 °C</title></rect>
+<rect x="384" y="362" width="38" height="16" fill="#abbfdc"><title>1911–1920 Aug: -0.79 °C</title></rect>
+<rect x="424" y="362" width="38" height="16" fill="#b2c4df"><title>1911–1920 Sep: -0.70 °C</title></rect>
+<rect x="464" y="362" width="38" height="16" fill="#799ccd"><title>1911–1920 Oct: -1.38 °C</title></rect>
+<rect x="504" y="362" width="38" height="16" fill="#d1dae7"><title>1911–1920 Nov: -0.34 °C</title></rect>
+<rect x="544" y="362" width="38" height="16" fill="#ca6762"><title>1911–1920 Dec: +1.67 °C</title></rect>
+<rect x="598" y="362" width="38" height="16" fill="#e4e8ec"><title>1911–1920 whole year: -0.12 °C</title></rect>
+<text x="94.0" y="392.0" font-size="11" fill="#666666" text-anchor="end">1921–1930</text>
+<rect x="104" y="380" width="38" height="16" fill="#e2b1ac"><title>1921–1930 Jan: +0.77 °C</title></rect>
+<rect x="144" y="380" width="38" height="16" fill="#cbd6e6"><title>1921–1930 Feb: -0.41 °C</title></rect>
+<rect x="184" y="380" width="38" height="16" fill="#e8cac7"><title>1921–1930 Mar: +0.46 °C</title></rect>
+<rect x="224" y="380" width="38" height="16" fill="#bdcce2"><title>1921–1930 Apr: -0.57 °C</title></rect>
+<rect x="264" y="380" width="38" height="16" fill="#e3e6ec"><title>1921–1930 May: -0.14 °C</title></rect>
+<rect x="304" y="380" width="38" height="16" fill="#bdcce2"><title>1921–1930 Jun: -0.57 °C</title></rect>
+<rect x="344" y="380" width="38" height="16" fill="#ead4d2"><title>1921–1930 Jul: +0.33 °C</title></rect>
+<rect x="384" y="380" width="38" height="16" fill="#cdd7e6"><title>1921–1930 Aug: -0.39 °C</title></rect>
+<rect x="424" y="380" width="38" height="16" fill="#eaebee"><title>1921–1930 Sep: -0.06 °C</title></rect>
+<rect x="464" y="380" width="38" height="16" fill="#ebd7d5"><title>1921–1930 Oct: +0.29 °C</title></rect>
+<rect x="504" y="380" width="38" height="16" fill="#ecdbd9"><title>1921–1930 Nov: +0.25 °C</title></rect>
+<rect x="544" y="380" width="38" height="16" fill="#bfcee2"><title>1921–1930 Dec: -0.55 °C</title></rect>
+<rect x="598" y="380" width="38" height="16" fill="#ebecee"><title>1921–1930 whole year: -0.05 °C</title></rect>
+<text x="94.0" y="410.0" font-size="11" fill="#666666" text-anchor="end">1931–1940</text>
+<rect x="104" y="398" width="38" height="16" fill="#ede5e4"><title>1931–1940 Jan: +0.12 °C</title></rect>
+<rect x="144" y="398" width="38" height="16" fill="#c1cfe3"><title>1931–1940 Feb: -0.53 °C</title></rect>
+<rect x="184" y="398" width="38" height="16" fill="#eaebee"><title>1931–1940 Mar: -0.06 °C</title></rect>
+<rect x="224" y="398" width="38" height="16" fill="#c9d4e5"><title>1931–1940 Apr: -0.44 °C</title></rect>
+<rect x="264" y="398" width="38" height="16" fill="#c0cee3"><title>1931–1940 May: -0.54 °C</title></rect>
+<rect x="304" y="398" width="38" height="16" fill="#ecdbd9"><title>1931–1940 Jun: +0.25 °C</title></rect>
+<rect x="344" y="398" width="38" height="16" fill="#e3e6ec"><title>1931–1940 Jul: -0.14 °C</title></rect>
+<rect x="384" y="398" width="38" height="16" fill="#d4dce8"><title>1931–1940 Aug: -0.31 °C</title></rect>
+<rect x="424" y="398" width="38" height="16" fill="#eeeeef"><title>1931–1940 Sep: -0.01 °C</title></rect>
+<rect x="464" y="398" width="38" height="16" fill="#a6bbdb"><title>1931–1940 Oct: -0.85 °C</title></rect>
+<rect x="504" y="398" width="38" height="16" fill="#d9948e"><title>1931–1940 Nov: +1.13 °C</title></rect>
+<rect x="544" y="398" width="38" height="16" fill="#98b2d7"><title>1931–1940 Dec: -1.01 °C</title></rect>
+<rect x="598" y="398" width="38" height="16" fill="#dee3eb"><title>1931–1940 whole year: -0.20 °C</title></rect>
+<text x="94.0" y="428.0" font-size="11" fill="#666666" text-anchor="end">1941–1950</text>
+<rect x="104" y="416" width="38" height="16" fill="#acc0dd"><title>1941–1950 Jan: -0.77 °C</title></rect>
+<rect x="144" y="416" width="38" height="16" fill="#eeebeb"><title>1941–1950 Feb: +0.05 °C</title></rect>
+<rect x="184" y="416" width="38" height="16" fill="#d88e88"><title>1941–1950 Mar: +1.20 °C</title></rect>
+<rect x="224" y="416" width="38" height="16" fill="#d3817b"><title>1941–1950 Apr: +1.36 °C</title></rect>
+<rect x="264" y="416" width="38" height="16" fill="#e7c5c1"><title>1941–1950 May: +0.52 °C</title></rect>
+<rect x="304" y="416" width="38" height="16" fill="#eee8e7"><title>1941–1950 Jun: +0.09 °C</title></rect>
+<rect x="344" y="416" width="38" height="16" fill="#ead2cf"><title>1941–1950 Jul: +0.36 °C</title></rect>
+<rect x="384" y="416" width="38" height="16" fill="#e4b9b5"><title>1941–1950 Aug: +0.67 °C</title></rect>
+<rect x="424" y="416" width="38" height="16" fill="#d9948e"><title>1941–1950 Sep: +1.13 °C</title></rect>
+<rect x="464" y="416" width="38" height="16" fill="#e6c3bf"><title>1941–1950 Oct: +0.55 °C</title></rect>
+<rect x="504" y="416" width="38" height="16" fill="#d0dae7"><title>1941–1950 Nov: -0.35 °C</title></rect>
+<rect x="544" y="416" width="38" height="16" fill="#e8eaed"><title>1941–1950 Dec: -0.08 °C</title></rect>
+<rect x="598" y="416" width="38" height="16" fill="#e9cfcc"><title>1941–1950 whole year: +0.40 °C</title></rect>
+<text x="94.0" y="446.0" font-size="11" fill="#666666" text-anchor="end">1951–1960</text>
+<rect x="104" y="434" width="38" height="16" fill="#e4e7ec"><title>1951–1960 Jan: -0.13 °C</title></rect>
+<rect x="144" y="434" width="38" height="16" fill="#a6bbdb"><title>1951–1960 Feb: -0.85 °C</title></rect>
+<rect x="184" y="434" width="38" height="16" fill="#e0aba6"><title>1951–1960 Mar: +0.84 °C</title></rect>
+<rect x="224" y="434" width="38" height="16" fill="#d8dfe9"><title>1951–1960 Apr: -0.26 °C</title></rect>
+<rect x="264" y="434" width="38" height="16" fill="#c9d5e5"><title>1951–1960 May: -0.43 °C</title></rect>
+<rect x="304" y="434" width="38" height="16" fill="#d2dbe8"><title>1951–1960 Jun: -0.33 °C</title></rect>
+<rect x="344" y="434" width="38" height="16" fill="#e2e6ec"><title>1951–1960 Jul: -0.15 °C</title></rect>
+<rect x="384" y="434" width="38" height="16" fill="#d4dce8"><title>1951–1960 Aug: -0.31 °C</title></rect>
+<rect x="424" y="434" width="38" height="16" fill="#eeeaea"><title>1951–1960 Sep: +0.06 °C</title></rect>
+<rect x="464" y="434" width="38" height="16" fill="#efeeee"><title>1951–1960 Oct: +0.01 °C</title></rect>
+<rect x="504" y="434" width="38" height="16" fill="#ead3d0"><title>1951–1960 Nov: +0.35 °C</title></rect>
+<rect x="544" y="434" width="38" height="16" fill="#cf766f"><title>1951–1960 Dec: +1.50 °C</title></rect>
+<rect x="598" y="434" width="38" height="16" fill="#efeded"><title>1951–1960 whole year: +0.03 °C</title></rect>
+<text x="94.0" y="464.0" font-size="11" fill="#666666" text-anchor="end">1961–1970</text>
+<rect x="104" y="452" width="38" height="16" fill="#c6d2e4"><title>1961–1970 Jan: -0.47 °C</title></rect>
+<rect x="144" y="452" width="38" height="16" fill="#e0e5eb"><title>1961–1970 Feb: -0.17 °C</title></rect>
+<rect x="184" y="452" width="38" height="16" fill="#bdcce2"><title>1961–1970 Mar: -0.57 °C</title></rect>
+<rect x="224" y="452" width="38" height="16" fill="#e7c7c3"><title>1961–1970 Apr: +0.50 °C</title></rect>
+<rect x="264" y="452" width="38" height="16" fill="#a0b7d9"><title>1961–1970 May: -0.92 °C</title></rect>
+<rect x="304" y="452" width="38" height="16" fill="#efeded"><title>1961–1970 Jun: +0.02 °C</title></rect>
+<rect x="344" y="452" width="38" height="16" fill="#d1dae7"><title>1961–1970 Jul: -0.34 °C</title></rect>
+<rect x="384" y="452" width="38" height="16" fill="#b8c9e0"><title>1961–1970 Aug: -0.63 °C</title></rect>
+<rect x="424" y="452" width="38" height="16" fill="#e3b3af"><title>1961–1970 Sep: +0.74 °C</title></rect>
+<rect x="464" y="452" width="38" height="16" fill="#d68882"><title>1961–1970 Oct: +1.27 °C</title></rect>
+<rect x="504" y="452" width="38" height="16" fill="#e3b6b1"><title>1961–1970 Nov: +0.71 °C</title></rect>
+<rect x="544" y="452" width="38" height="16" fill="#6d93c9"><title>1961–1970 Dec: -1.53 °C</title></rect>
+<rect x="598" y="452" width="38" height="16" fill="#e5e8ec"><title>1961–1970 whole year: -0.11 °C</title></rect>
+<text x="94.0" y="482.0" font-size="11" fill="#666666" text-anchor="end">1971–1980</text>
+<rect x="104" y="470" width="38" height="16" fill="#dfa6a0"><title>1971–1980 Jan: +0.91 °C</title></rect>
+<rect x="144" y="470" width="38" height="16" fill="#dda19b"><title>1971–1980 Feb: +0.97 °C</title></rect>
+<rect x="184" y="470" width="38" height="16" fill="#e1aca7"><title>1971–1980 Mar: +0.83 °C</title></rect>
+<rect x="224" y="470" width="38" height="16" fill="#7e9fcf"><title>1971–1980 Apr: -1.32 °C</title></rect>
+<rect x="264" y="470" width="38" height="16" fill="#c0cee3"><title>1971–1980 May: -0.54 °C</title></rect>
+<rect x="304" y="470" width="38" height="16" fill="#b1c3de"><title>1971–1980 Jun: -0.72 °C</title></rect>
+<rect x="344" y="470" width="38" height="16" fill="#bbcbe1"><title>1971–1980 Jul: -0.60 °C</title></rect>
+<rect x="384" y="470" width="38" height="16" fill="#dde3eb"><title>1971–1980 Aug: -0.20 °C</title></rect>
+<rect x="424" y="470" width="38" height="16" fill="#d5dde8"><title>1971–1980 Sep: -0.30 °C</title></rect>
+<rect x="464" y="470" width="38" height="16" fill="#d2dbe8"><title>1971–1980 Oct: -0.33 °C</title></rect>
+<rect x="504" y="470" width="38" height="16" fill="#eaebee"><title>1971–1980 Nov: -0.06 °C</title></rect>
+<rect x="544" y="470" width="38" height="16" fill="#d4857f"><title>1971–1980 Dec: +1.31 °C</title></rect>
+<rect x="598" y="470" width="38" height="16" fill="#efefef"><title>1971–1980 whole year: -0.00 °C</title></rect>
+<text x="94.0" y="500.0" font-size="11" fill="#666666" text-anchor="end">1981–1990</text>
+<rect x="104" y="488" width="38" height="16" fill="#e2b2ad"><title>1981–1990 Jan: +0.76 °C</title></rect>
+<rect x="144" y="488" width="38" height="16" fill="#c5d2e4"><title>1981–1990 Feb: -0.48 °C</title></rect>
+<rect x="184" y="488" width="38" height="16" fill="#e3b4af"><title>1981–1990 Mar: +0.73 °C</title></rect>
+<rect x="224" y="488" width="38" height="16" fill="#eaebee"><title>1981–1990 Apr: -0.06 °C</title></rect>
+<rect x="264" y="488" width="38" height="16" fill="#ede4e3"><title>1981–1990 May: +0.13 °C</title></rect>
+<rect x="304" y="488" width="38" height="16" fill="#cad5e5"><title>1981–1990 Jun: -0.42 °C</title></rect>
+<rect x="344" y="488" width="38" height="16" fill="#e3b4af"><title>1981–1990 Jul: +0.73 °C</title></rect>
+<rect x="384" y="488" width="38" height="16" fill="#e9cdca"><title>1981–1990 Aug: +0.42 °C</title></rect>
+<rect x="424" y="488" width="38" height="16" fill="#e4bab5"><title>1981–1990 Sep: +0.66 °C</title></rect>
+<rect x="464" y="488" width="38" height="16" fill="#cd716b"><title>1981–1990 Oct: +1.55 °C</title></rect>
+<rect x="504" y="488" width="38" height="16" fill="#e4b8b4"><title>1981–1990 Nov: +0.68 °C</title></rect>
+<rect x="544" y="488" width="38" height="16" fill="#cb6c66"><title>1981–1990 Dec: +1.62 °C</title></rect>
+<rect x="598" y="488" width="38" height="16" fill="#e7c4c1"><title>1981–1990 whole year: +0.53 °C</title></rect>
+<text x="94.0" y="518.0" font-size="11" fill="#666666" text-anchor="end">1991–2000</text>
+<rect x="104" y="506" width="38" height="16" fill="#cb6a64"><title>1991–2000 Jan: +1.64 °C</title></rect>
+<rect x="144" y="506" width="38" height="16" fill="#d58680"><title>1991–2000 Feb: +1.30 °C</title></rect>
+<rect x="184" y="506" width="38" height="16" fill="#d27d77"><title>1991–2000 Mar: +1.41 °C</title></rect>
+<rect x="224" y="506" width="38" height="16" fill="#e8c7c4"><title>1991–2000 Apr: +0.49 °C</title></rect>
+<rect x="264" y="506" width="38" height="16" fill="#e0a8a3"><title>1991–2000 May: +0.88 °C</title></rect>
+<rect x="304" y="506" width="38" height="16" fill="#e9ccc9"><title>1991–2000 Jun: +0.43 °C</title></rect>
+<rect x="344" y="506" width="38" height="16" fill="#e6bfbb"><title>1991–2000 Jul: +0.59 °C</title></rect>
+<rect x="384" y="506" width="38" height="16" fill="#cf756f"><title>1991–2000 Aug: +1.51 °C</title></rect>
+<rect x="424" y="506" width="38" height="16" fill="#ecdfdd"><title>1991–2000 Sep: +0.20 °C</title></rect>
+<rect x="464" y="506" width="38" height="16" fill="#ede3e2"><title>1991–2000 Oct: +0.15 °C</title></rect>
+<rect x="504" y="506" width="38" height="16" fill="#e9cecb"><title>1991–2000 Nov: +0.41 °C</title></rect>
+<rect x="544" y="506" width="38" height="16" fill="#da9690"><title>1991–2000 Dec: +1.10 °C</title></rect>
+<rect x="598" y="506" width="38" height="16" fill="#e0aba6"><title>1991–2000 whole year: +0.84 °C</title></rect>
+<text x="94.0" y="536.0" font-size="11" fill="#666666" text-anchor="end">2001–2010</text>
+<rect x="104" y="524" width="38" height="16" fill="#dc9d98"><title>2001–2010 Jan: +1.01 °C</title></rect>
+<rect x="144" y="524" width="38" height="16" fill="#e0aaa4"><title>2001–2010 Feb: +0.86 °C</title></rect>
+<rect x="184" y="524" width="38" height="16" fill="#d58680"><title>2001–2010 Mar: +1.30 °C</title></rect>
+<rect x="224" y="524" width="38" height="16" fill="#cb6c66"><title>2001–2010 Apr: +1.62 °C</title></rect>
+<rect x="264" y="524" width="38" height="16" fill="#d27f78"><title>2001–2010 May: +1.39 °C</title></rect>
+<rect x="304" y="524" width="38" height="16" fill="#c35551"><title>2001–2010 Jun: +1.88 °C</title></rect>
+<rect x="344" y="524" width="38" height="16" fill="#d07a73"><title>2001–2010 Jul: +1.45 °C</title></rect>
+<rect x="384" y="524" width="38" height="16" fill="#da9690"><title>2001–2010 Aug: +1.10 °C</title></rect>
+<rect x="424" y="524" width="38" height="16" fill="#efedec"><title>2001–2010 Sep: +0.03 °C</title></rect>
+<rect x="464" y="524" width="38" height="16" fill="#cf756f"><title>2001–2010 Oct: +1.51 °C</title></rect>
+<rect x="504" y="524" width="38" height="16" fill="#cf7670"><title>2001–2010 Nov: +1.49 °C</title></rect>
+<rect x="544" y="524" width="38" height="16" fill="#e8c9c6"><title>2001–2010 Dec: +0.47 °C</title></rect>
+<rect x="598" y="524" width="38" height="16" fill="#d8908a"><title>2001–2010 whole year: +1.18 °C</title></rect>
+<defs><linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#ab021b"/><stop offset="0.05" stop-color="#b53032"/><stop offset="0.10" stop-color="#be4a47"/><stop offset="0.15" stop-color="#c7605b"/><stop offset="0.20" stop-color="#cf766f"/><stop offset="0.25" stop-color="#d68a84"/><stop offset="0.30" stop-color="#dd9e99"/><stop offset="0.35" stop-color="#e2b2ae"/><stop offset="0.40" stop-color="#e7c7c3"/><stop offset="0.45" stop-color="#ecdbd9"/><stop offset="0.50" stop-color="#efefef"/><stop offset="0.55" stop-color="#d9e0e9"/><stop offset="0.60" stop-color="#c3d1e4"/><stop offset="0.65" stop-color="#aec1dd"/><stop offset="0.70" stop-color="#99b2d7"/><stop offset="0.75" stop-color="#84a3d1"/><stop offset="0.80" stop-color="#6f94ca"/><stop offset="0.85" stop-color="#5b85c3"/><stop offset="0.90" stop-color="#4676bb"/><stop offset="0.95" stop-color="#3067b4"/><stop offset="1.00" stop-color="#1757ac"/></linearGradient></defs>
+<text x="706.0" y="118.0" font-size="11" fill="#666666" text-anchor="start">°C from the month's average</text>
+<rect x="706" y="128" width="16" height="230" fill="url(#key)"/>
+<line x1="722.0" y1="151.0" x2="727.0" y2="151.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="732.0" y="155.0" font-size="11" fill="#666666" text-anchor="start">+2</text>
+<line x1="722.0" y1="197.0" x2="727.0" y2="197.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="732.0" y="201.0" font-size="11" fill="#666666" text-anchor="start">+1</text>
+<line x1="722.0" y1="243.0" x2="727.0" y2="243.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="732.0" y="247.0" font-size="11" fill="#666666" text-anchor="start">0</text>
+<line x1="722.0" y1="289.0" x2="727.0" y2="289.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="732.0" y="293.0" font-size="11" fill="#666666" text-anchor="start">−1</text>
+<line x1="722.0" y1="335.0" x2="727.0" y2="335.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="732.0" y="339.0" font-size="11" fill="#666666" text-anchor="start">−2</text>
+<text x="706.0" y="384.0" font-size="11" fill="#666666" text-anchor="start">Values beyond ±2.5 °C would</text>
+<text x="706.0" y="399.0" font-size="11" fill="#666666" text-anchor="start">take the end colours; the</text>
+<text x="706.0" y="414.0" font-size="11" fill="#666666" text-anchor="start">largest here is 2.47 °C.</text>
+<text x="706.0" y="442.0" font-size="11" fill="#666666" text-anchor="start">“Year” is the decade's mean</text>
+<text x="706.0" y="457.0" font-size="11" fill="#666666" text-anchor="start">minus the 230-year mean.</text>
+</svg>

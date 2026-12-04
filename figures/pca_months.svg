@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<title>Correlation of each month with the first two principal components</title>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="30.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What the first two principal components measure</text>
+<text x="30.0" y="54.0" font-size="13" fill="#666666" text-anchor="start">Correlation of each month with the component. PCA of the 23 decades × 12 months, every month standardised.</text>
+<text x="60.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Dim 1 · 38.0 % of the variance</text>
+<text x="60.0" y="110.0" font-size="12" fill="#666666" text-anchor="start">All twelve months are positive: a high score means a warm decade.</text>
+<line x1="60.0" y1="342.0" x2="460.0" y2="342.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52.0" y="346.0" font-size="11" fill="#666666" text-anchor="end">−1.0</text>
+<line x1="60.0" y1="289.5" x2="460.0" y2="289.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52.0" y="293.5" font-size="11" fill="#666666" text-anchor="end">−0.5</text>
+<line x1="60.0" y1="184.5" x2="460.0" y2="184.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52.0" y="188.5" font-size="11" fill="#666666" text-anchor="end">+0.5</text>
+<line x1="60.0" y1="132.0" x2="460.0" y2="132.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52.0" y="136.0" font-size="11" fill="#666666" text-anchor="end">1.0</text>
+<text x="52.0" y="241.0" font-size="11" fill="#666666" text-anchor="end">0</text>
+<path d="M66.7,237.0 L66.7,191.4 Q66.7,187.4 70.7,187.4 L82.7,187.4 Q86.7,187.4 86.7,191.4 L86.7,237.0 Z" fill="#257de0"><title>Jan: +0.47</title></path>
+<text x="76.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jan</text>
+<path d="M100.0,237.0 L100.0,198.2 Q100.0,194.2 104.0,194.2 L116.0,194.2 Q120.0,194.2 120.0,198.2 L120.0,237.0 Z" fill="#257de0"><title>Feb: +0.41</title></path>
+<text x="110.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Feb</text>
+<path d="M133.3,237.0 L133.3,177.6 Q133.3,173.6 137.3,173.6 L149.3,173.6 Q153.3,173.6 153.3,177.6 L153.3,237.0 Z" fill="#257de0"><title>Mar: +0.60</title></path>
+<text x="143.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Mar</text>
+<path d="M166.7,237.0 L166.7,169.3 Q166.7,165.3 170.7,165.3 L182.7,165.3 Q186.7,165.3 186.7,169.3 L186.7,237.0 Z" fill="#257de0"><title>Apr: +0.68</title></path>
+<text x="176.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Apr</text>
+<path d="M200.0,237.0 L200.0,178.9 Q200.0,174.9 204.0,174.9 L216.0,174.9 Q220.0,174.9 220.0,178.9 L220.0,237.0 Z" fill="#257de0"><title>May: +0.59</title></path>
+<text x="210.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">May</text>
+<path d="M233.3,237.0 L233.3,184.1 Q233.3,180.1 237.3,180.1 L249.3,180.1 Q253.3,180.1 253.3,184.1 L253.3,237.0 Z" fill="#257de0"><title>Jun: +0.54</title></path>
+<text x="243.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jun</text>
+<path d="M266.7,237.0 L266.7,151.9 Q266.7,147.9 270.7,147.9 L282.7,147.9 Q286.7,147.9 286.7,151.9 L286.7,237.0 Z" fill="#257de0"><title>Jul: +0.85</title></path>
+<text x="276.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jul</text>
+<path d="M300.0,237.0 L300.0,149.9 Q300.0,145.9 304.0,145.9 L316.0,145.9 Q320.0,145.9 320.0,149.9 L320.0,237.0 Z" fill="#257de0"><title>Aug: +0.87</title></path>
+<text x="310.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Aug</text>
+<path d="M333.3,237.0 L333.3,178.8 Q333.3,174.8 337.3,174.8 L349.3,174.8 Q353.3,174.8 353.3,178.8 L353.3,237.0 Z" fill="#257de0"><title>Sep: +0.59</title></path>
+<text x="343.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Sep</text>
+<path d="M366.7,237.0 L366.7,173.9 Q366.7,169.9 370.7,169.9 L382.7,169.9 Q386.7,169.9 386.7,173.9 L386.7,237.0 Z" fill="#257de0"><title>Oct: +0.64</title></path>
+<text x="376.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Oct</text>
+<path d="M400.0,237.0 L400.0,182.8 Q400.0,178.8 404.0,178.8 L416.0,178.8 Q420.0,178.8 420.0,182.8 L420.0,237.0 Z" fill="#257de0"><title>Nov: +0.55</title></path>
+<text x="410.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Nov</text>
+<path d="M433.3,237.0 L433.3,200.4 Q433.3,196.4 437.3,196.4 L449.3,196.4 Q453.3,196.4 453.3,200.4 L453.3,237.0 Z" fill="#257de0"><title>Dec: +0.39</title></path>
+<text x="443.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Dec</text>
+<line x1="60.0" y1="237.0" x2="460.0" y2="237.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="310.0" y="138.9" font-size="11" fill="#191919" text-anchor="middle">+0.87</text>
+<text x="443.3" y="189.4" font-size="11" fill="#191919" text-anchor="middle">+0.39</text>
+<text x="530.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Dim 2 · 15.7 % of the variance</text>
+<text x="530.0" y="110.0" font-size="12" fill="#666666" text-anchor="start">Winter months on one side, summer months on the other.</text>
+<line x1="530.0" y1="342.0" x2="930.0" y2="342.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="522.0" y="346.0" font-size="11" fill="#666666" text-anchor="end">−1.0</text>
+<line x1="530.0" y1="289.5" x2="930.0" y2="289.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="522.0" y="293.5" font-size="11" fill="#666666" text-anchor="end">−0.5</text>
+<line x1="530.0" y1="184.5" x2="930.0" y2="184.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="522.0" y="188.5" font-size="11" fill="#666666" text-anchor="end">+0.5</text>
+<line x1="530.0" y1="132.0" x2="930.0" y2="132.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="522.0" y="136.0" font-size="11" fill="#666666" text-anchor="end">1.0</text>
+<text x="522.0" y="241.0" font-size="11" fill="#666666" text-anchor="end">0</text>
+<path d="M536.7,237.0 L536.7,237.0 Q536.7,233.0 540.7,233.0 L552.7,233.0 Q556.7,233.0 556.7,237.0 L556.7,237.0 Z" fill="#257de0"><title>Jan: +0.04</title></path>
+<text x="546.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jan</text>
+<path d="M570.0,237.0 L570.0,188.1 Q570.0,184.1 574.0,184.1 L586.0,184.1 Q590.0,184.1 590.0,188.1 L590.0,237.0 Z" fill="#257de0"><title>Feb: +0.50</title></path>
+<text x="580.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Feb</text>
+<path d="M603.3,237.0 L603.3,172.1 Q603.3,168.1 607.3,168.1 L619.3,168.1 Q623.3,168.1 623.3,172.1 L623.3,237.0 Z" fill="#257de0"><title>Mar: +0.66</title></path>
+<text x="613.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Mar</text>
+<path d="M636.7,237.0 L636.7,256.1 Q636.7,260.1 640.7,260.1 L652.7,260.1 Q656.7,260.1 656.7,256.1 L656.7,237.0 Z" fill="#257de0"><title>Apr: -0.22</title></path>
+<text x="646.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Apr</text>
+<path d="M670.0,237.0 L670.0,227.9 Q670.0,223.9 674.0,223.9 L686.0,223.9 Q690.0,223.9 690.0,227.9 L690.0,237.0 Z" fill="#257de0"><title>May: +0.12</title></path>
+<text x="680.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">May</text>
+<path d="M703.3,237.0 L703.3,282.8 Q703.3,286.8 707.3,286.8 L719.3,286.8 Q723.3,286.8 723.3,282.8 L723.3,237.0 Z" fill="#257de0"><title>Jun: -0.47</title></path>
+<text x="713.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jun</text>
+<path d="M736.7,237.0 L736.7,267.9 Q736.7,271.9 740.7,271.9 L752.7,271.9 Q756.7,271.9 756.7,267.9 L756.7,237.0 Z" fill="#257de0"><title>Jul: -0.33</title></path>
+<text x="746.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Jul</text>
+<path d="M770.0,237.0 L770.0,247.1 Q770.0,251.1 774.0,251.1 L786.0,251.1 Q790.0,251.1 790.0,247.1 L790.0,237.0 Z" fill="#257de0"><title>Aug: -0.13</title></path>
+<text x="780.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Aug</text>
+<path d="M803.3,237.0 L803.3,262.4 Q803.3,266.4 807.3,266.4 L819.3,266.4 Q823.3,266.4 823.3,262.4 L823.3,237.0 Z" fill="#257de0"><title>Sep: -0.28</title></path>
+<text x="813.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Sep</text>
+<path d="M836.7,237.0 L836.7,260.1 Q836.7,264.1 840.7,264.1 L852.7,264.1 Q856.7,264.1 856.7,260.1 L856.7,237.0 Z" fill="#257de0"><title>Oct: -0.26</title></path>
+<text x="846.7" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Oct</text>
+<path d="M870.0,237.0 L870.0,211.8 Q870.0,207.8 874.0,207.8 L886.0,207.8 Q890.0,207.8 890.0,211.8 L890.0,237.0 Z" fill="#257de0"><title>Nov: +0.28</title></path>
+<text x="880.0" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Nov</text>
+<path d="M903.3,237.0 L903.3,162.7 Q903.3,158.7 907.3,158.7 L919.3,158.7 Q923.3,158.7 923.3,162.7 L923.3,237.0 Z" fill="#257de0"><title>Dec: +0.75</title></path>
+<text x="913.3" y="362.0" font-size="11" fill="#666666" text-anchor="middle">Dec</text>
+<line x1="530.0" y1="237.0" x2="930.0" y2="237.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="913.3" y="151.7" font-size="11" fill="#191919" text-anchor="middle">+0.75</text>
+<text x="713.3" y="302.8" font-size="11" fill="#191919" text-anchor="middle">−0.47</text>
+</svg>

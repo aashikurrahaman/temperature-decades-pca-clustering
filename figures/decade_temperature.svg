@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<title>Mean temperature of each decade from 1781 to 2010, with the 1851-1900 average for reference</title>
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="30.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Mean temperature of each decade, 1781–2010</text>
+<text x="30.0" y="54.0" font-size="13" fill="#666666" text-anchor="start">Average of the twelve monthly means; one point per decade, drawn at its middle year.</text>
+<line x1="64.0" y1="378.0" x2="770.0" y2="378.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="382.0" font-size="11" fill="#666666" text-anchor="end">5.5</text>
+<line x1="64.0" y1="315.3" x2="770.0" y2="315.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="319.3" font-size="11" fill="#666666" text-anchor="end">6.0</text>
+<line x1="64.0" y1="252.7" x2="770.0" y2="252.7" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="256.7" font-size="11" fill="#666666" text-anchor="end">6.5</text>
+<line x1="64.0" y1="190.0" x2="770.0" y2="190.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="194.0" font-size="11" fill="#666666" text-anchor="end">7.0</text>
+<line x1="64.0" y1="127.3" x2="770.0" y2="127.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="131.3" font-size="11" fill="#666666" text-anchor="end">7.5</text>
+<text x="56.0" y="82.0" font-size="11" fill="#666666" text-anchor="end">°C</text>
+<line x1="64.0" y1="378.0" x2="770.0" y2="378.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="125.4" y1="378.0" x2="125.4" y2="383.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="125.4" y="398.0" font-size="11" fill="#666666" text-anchor="middle">1800</text>
+<line x1="278.9" y1="378.0" x2="278.9" y2="383.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="278.9" y="398.0" font-size="11" fill="#666666" text-anchor="middle">1850</text>
+<line x1="432.3" y1="378.0" x2="432.3" y2="383.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="432.3" y="398.0" font-size="11" fill="#666666" text-anchor="middle">1900</text>
+<line x1="585.8" y1="378.0" x2="585.8" y2="383.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="585.8" y="398.0" font-size="11" fill="#666666" text-anchor="middle">1950</text>
+<line x1="739.3" y1="378.0" x2="739.3" y2="383.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="739.3" y="398.0" font-size="11" fill="#666666" text-anchor="middle">2000</text>
+<line x1="64.0" y1="320.8" x2="770.0" y2="320.8" stroke="#666666" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="780.0" y="324.8" font-size="12" fill="#666666" text-anchor="start">1851–1900 average, 5.96 °C</text>
+<polyline points="80.9,310.9 111.6,197.4 142.3,200.2 173.0,315.0 203.7,258.9 234.4,298.7 265.1,315.7 295.8,316.1 326.4,301.8 357.1,344.4 387.8,352.1 418.5,289.8 449.2,327.2 479.9,285.5 510.6,276.4 541.3,295.2 572.0,220.8 602.7,267.1 633.4,284.8 664.1,270.7 694.8,204.2 725.5,164.7 756.2,122.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="80.9" cy="310.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1781–1790: 6.04 °C</title></circle>
+<circle cx="111.6" cy="197.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1791–1800: 6.94 °C</title></circle>
+<circle cx="142.3" cy="200.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1801–1810: 6.92 °C</title></circle>
+<circle cx="173.0" cy="315.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1811–1820: 6.00 °C</title></circle>
+<circle cx="203.7" cy="258.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1821–1830: 6.45 °C</title></circle>
+<circle cx="234.4" cy="298.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1831–1840: 6.13 °C</title></circle>
+<circle cx="265.1" cy="315.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1841–1850: 6.00 °C</title></circle>
+<circle cx="295.8" cy="316.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1851–1860: 5.99 °C</title></circle>
+<circle cx="326.4" cy="301.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1861–1870: 6.11 °C</title></circle>
+<circle cx="357.1" cy="344.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1871–1880: 5.77 °C</title></circle>
+<circle cx="387.8" cy="352.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1881–1890: 5.71 °C</title></circle>
+<circle cx="418.5" cy="289.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1891–1900: 6.20 °C</title></circle>
+<circle cx="449.2" cy="327.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1901–1910: 5.91 °C</title></circle>
+<circle cx="479.9" cy="285.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1911–1920: 6.24 °C</title></circle>
+<circle cx="510.6" cy="276.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1921–1930: 6.31 °C</title></circle>
+<circle cx="541.3" cy="295.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1931–1940: 6.16 °C</title></circle>
+<circle cx="572.0" cy="220.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1941–1950: 6.75 °C</title></circle>
+<circle cx="602.7" cy="267.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1951–1960: 6.38 °C</title></circle>
+<circle cx="633.4" cy="284.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1961–1970: 6.24 °C</title></circle>
+<circle cx="664.1" cy="270.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1971–1980: 6.36 °C</title></circle>
+<circle cx="694.8" cy="204.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1981–1990: 6.89 °C</title></circle>
+<circle cx="725.5" cy="164.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>1991–2000: 7.20 °C</title></circle>
+<circle cx="756.2" cy="122.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2001–2010: 7.54 °C</title></circle>
+<text x="768.2" y="126.8" font-size="12" fill="#191919" text-anchor="start" font-weight="600">2001–2010: 7.54 °C</text>
+<text x="768.2" y="142.8" font-size="12" fill="#666666" text-anchor="start">+1.58 °C on 1851–1900</text>
+<text x="126.9" y="183.4" font-size="12" fill="#191919" text-anchor="middle">1791–1810: about 6.9 °C</text>
+</svg>

@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<title>The decades placed in the coolest, middle and warmest group by the story on the results slide, three clusterings in the deck and three re-runs without the year</title>
+<rect width="960" height="526" fill="#ffffff"/>
+<text x="30.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Which decades land in the warm group? Seven ways of splitting the decades into three</text>
+<text x="30.0" y="54.0" font-size="13" fill="#666666" text-anchor="start">Each row splits the 23 decades into three groups, coloured by the group's mean temperature.</text>
+<rect x="30" y="70" width="14" height="14" rx="2" fill="#4a79bd"/>
+<text x="50.0" y="81.0" font-size="12" fill="#191919" text-anchor="start">coolest group</text>
+<rect x="160" y="70" width="14" height="14" rx="2" fill="#d2d2d2"/>
+<text x="180.0" y="81.0" font-size="12" fill="#191919" text-anchor="start">middle group</text>
+<rect x="290" y="70" width="14" height="14" rx="2" fill="#c04f4b"/>
+<text x="310.0" y="81.0" font-size="12" fill="#191919" text-anchor="start">warmest group</text>
+<text x="30.0" y="142.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">In the deck</text>
+<line x1="30.0" y1="150.0" x2="926.0" y2="150.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="30.0" y="170.0" font-size="12" fill="#191919" text-anchor="start">Story on the results slide</text>
+<text x="30.0" y="184.0" font-size="11" fill="#666666" text-anchor="start">slide 37: pre-1950, 1950–1990, post-1990</text>
+<rect x="330" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1791–1800: cool group</title></rect>
+<rect x="382" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1801–1810: cool group</title></rect>
+<rect x="408" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1821–1830: cool group</title></rect>
+<rect x="460" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1891–1900: cool group</title></rect>
+<rect x="642" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1911–1920: cool group</title></rect>
+<rect x="694" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="160" width="24" height="24" rx="2" fill="#4a79bd"><title>1941–1950: cool group</title></rect>
+<rect x="772" y="160" width="24" height="24" rx="2" fill="#d2d2d2"><title>1951–1960: middle group</title></rect>
+<rect x="798" y="160" width="24" height="24" rx="2" fill="#d2d2d2"><title>1961–1970: middle group</title></rect>
+<rect x="824" y="160" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="160" width="24" height="24" rx="2" fill="#d2d2d2"><title>1981–1990: middle group</title></rect>
+<rect x="876" y="160" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="160" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="206.0" font-size="12" fill="#191919" text-anchor="start">Dendrogram</text>
+<text x="30.0" y="220.0" font-size="11" fill="#666666" text-anchor="start">slide 35 · complete linkage · year included</text>
+<rect x="330" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="196" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="196" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1811–1820: middle group</title></rect>
+<rect x="434" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1821–1830: middle group</title></rect>
+<rect x="460" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1841–1850: middle group</title></rect>
+<rect x="512" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1861–1870: middle group</title></rect>
+<rect x="564" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1891–1900: middle group</title></rect>
+<rect x="642" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1911–1920: middle group</title></rect>
+<rect x="694" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="196" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1941–1950: middle group</title></rect>
+<rect x="772" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1951–1960: middle group</title></rect>
+<rect x="798" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1961–1970: middle group</title></rect>
+<rect x="824" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="196" width="24" height="24" rx="2" fill="#d2d2d2"><title>1981–1990: middle group</title></rect>
+<rect x="876" y="196" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="196" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="242.0" font-size="12" fill="#191919" text-anchor="start">Colours on the decade map</text>
+<text x="30.0" y="256.0" font-size="11" fill="#666666" text-anchor="start">slide 33 · k-means, one start · year included</text>
+<rect x="330" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1821–1830: middle group</title></rect>
+<rect x="460" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1891–1900: middle group</title></rect>
+<rect x="642" y="232" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1911–1920: middle group</title></rect>
+<rect x="694" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1921–1930: middle group</title></rect>
+<rect x="720" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1931–1940: middle group</title></rect>
+<rect x="746" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>1941–1950: warm group</title></rect>
+<rect x="772" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1951–1960: middle group</title></rect>
+<rect x="798" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1961–1970: middle group</title></rect>
+<rect x="824" y="232" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>1981–1990: warm group</title></rect>
+<rect x="876" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="232" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="278.0" font-size="12" fill="#191919" text-anchor="start">Cluster plot</text>
+<text x="30.0" y="292.0" font-size="11" fill="#666666" text-anchor="start">slide 34 · k-means · year included</text>
+<rect x="330" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1821–1830: cool group</title></rect>
+<rect x="460" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1891–1900: cool group</title></rect>
+<rect x="642" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="268" width="24" height="24" rx="2" fill="#d2d2d2"><title>1911–1920: middle group</title></rect>
+<rect x="694" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>1941–1950: warm group</title></rect>
+<rect x="772" y="268" width="24" height="24" rx="2" fill="#d2d2d2"><title>1951–1960: middle group</title></rect>
+<rect x="798" y="268" width="24" height="24" rx="2" fill="#4a79bd"><title>1961–1970: cool group</title></rect>
+<rect x="824" y="268" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>1981–1990: warm group</title></rect>
+<rect x="876" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="268" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="330.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Re-run on the twelve months only</text>
+<line x1="30.0" y1="338.0" x2="926.0" y2="338.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="30.0" y="358.0" font-size="12" fill="#191919" text-anchor="start">Complete linkage</text>
+<text x="30.0" y="372.0" font-size="11" fill="#666666" text-anchor="start">same method as the deck's dendrogram</text>
+<rect x="330" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="348" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="348" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1821–1830: cool group</title></rect>
+<rect x="460" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1891–1900: cool group</title></rect>
+<rect x="642" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="348" width="24" height="24" rx="2" fill="#d2d2d2"><title>1911–1920: middle group</title></rect>
+<rect x="694" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1941–1950: cool group</title></rect>
+<rect x="772" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1951–1960: cool group</title></rect>
+<rect x="798" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1961–1970: cool group</title></rect>
+<rect x="824" y="348" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="348" width="24" height="24" rx="2" fill="#4a79bd"><title>1981–1990: cool group</title></rect>
+<rect x="876" y="348" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="348" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="394.0" font-size="12" fill="#191919" text-anchor="start">Ward linkage</text>
+<text x="30.0" y="408.0" font-size="11" fill="#666666" text-anchor="start">the method on the deck's method slide</text>
+<rect x="330" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="384" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="384" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1821–1830: middle group</title></rect>
+<rect x="460" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1891–1900: middle group</title></rect>
+<rect x="642" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1911–1920: cool group</title></rect>
+<rect x="694" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1941–1950: middle group</title></rect>
+<rect x="772" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1951–1960: middle group</title></rect>
+<rect x="798" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1961–1970: middle group</title></rect>
+<rect x="824" y="384" width="24" height="24" rx="2" fill="#4a79bd"><title>1971–1980: cool group</title></rect>
+<rect x="850" y="384" width="24" height="24" rx="2" fill="#d2d2d2"><title>1981–1990: middle group</title></rect>
+<rect x="876" y="384" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="384" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="30.0" y="430.0" font-size="12" fill="#191919" text-anchor="start">k-means</text>
+<text x="30.0" y="444.0" font-size="11" fill="#666666" text-anchor="start">best of 50 random starts</text>
+<rect x="330" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1781–1790: cool group</title></rect>
+<rect x="356" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>1791–1800: warm group</title></rect>
+<rect x="382" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>1801–1810: warm group</title></rect>
+<rect x="408" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1811–1820: cool group</title></rect>
+<rect x="434" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1821–1830: cool group</title></rect>
+<rect x="460" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1831–1840: cool group</title></rect>
+<rect x="486" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1841–1850: cool group</title></rect>
+<rect x="512" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1851–1860: cool group</title></rect>
+<rect x="538" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1861–1870: cool group</title></rect>
+<rect x="564" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1871–1880: cool group</title></rect>
+<rect x="590" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1881–1890: cool group</title></rect>
+<rect x="616" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1891–1900: cool group</title></rect>
+<rect x="642" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1901–1910: cool group</title></rect>
+<rect x="668" y="420" width="24" height="24" rx="2" fill="#d2d2d2"><title>1911–1920: middle group</title></rect>
+<rect x="694" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1921–1930: cool group</title></rect>
+<rect x="720" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1931–1940: cool group</title></rect>
+<rect x="746" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>1941–1950: warm group</title></rect>
+<rect x="772" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1951–1960: cool group</title></rect>
+<rect x="798" y="420" width="24" height="24" rx="2" fill="#4a79bd"><title>1961–1970: cool group</title></rect>
+<rect x="824" y="420" width="24" height="24" rx="2" fill="#d2d2d2"><title>1971–1980: middle group</title></rect>
+<rect x="850" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>1981–1990: warm group</title></rect>
+<rect x="876" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>1991–2000: warm group</title></rect>
+<rect x="902" y="420" width="24" height="24" rx="2" fill="#c04f4b"><title>2001–2010: warm group</title></rect>
+<text x="346.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 346.0 458.0)">1781</text>
+<text x="372.0" y="458.0" font-size="10" fill="#191919" text-anchor="end" font-weight="600" transform="rotate(-60 372.0 458.0)">1791</text>
+<text x="398.0" y="458.0" font-size="10" fill="#191919" text-anchor="end" font-weight="600" transform="rotate(-60 398.0 458.0)">1801</text>
+<text x="424.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 424.0 458.0)">1811</text>
+<text x="450.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 450.0 458.0)">1821</text>
+<text x="476.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 476.0 458.0)">1831</text>
+<text x="502.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 502.0 458.0)">1841</text>
+<text x="528.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 528.0 458.0)">1851</text>
+<text x="554.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 554.0 458.0)">1861</text>
+<text x="580.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 580.0 458.0)">1871</text>
+<text x="606.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 606.0 458.0)">1881</text>
+<text x="632.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 632.0 458.0)">1891</text>
+<text x="658.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 658.0 458.0)">1901</text>
+<text x="684.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 684.0 458.0)">1911</text>
+<text x="710.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 710.0 458.0)">1921</text>
+<text x="736.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 736.0 458.0)">1931</text>
+<text x="762.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 762.0 458.0)">1941</text>
+<text x="788.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 788.0 458.0)">1951</text>
+<text x="814.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 814.0 458.0)">1961</text>
+<text x="840.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 840.0 458.0)">1971</text>
+<text x="866.0" y="458.0" font-size="10" fill="#666666" text-anchor="end" transform="rotate(-60 866.0 458.0)">1981</text>
+<text x="892.0" y="458.0" font-size="10" fill="#191919" text-anchor="end" font-weight="600" transform="rotate(-60 892.0 458.0)">1991</text>
+<text x="918.0" y="458.0" font-size="10" fill="#191919" text-anchor="end" font-weight="600" transform="rotate(-60 918.0 458.0)">2001</text>
+<path d="M363.0,506.0 L373.0,506.0 L368.0,498.0 Z" fill="#191919"/>
+<path d="M389.0,506.0 L399.0,506.0 L394.0,498.0 Z" fill="#191919"/>
+<path d="M883.0,506.0 L893.0,506.0 L888.0,498.0 Z" fill="#191919"/>
+<path d="M909.0,506.0 L919.0,506.0 L914.0,498.0 Z" fill="#191919"/>
+<text x="30.0" y="506.0" font-size="11" fill="#666666" text-anchor="start">▲ warm in all three re-runs (first year of each decade shown)</text>
+</svg>
