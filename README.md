@@ -298,7 +298,7 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 6. UC Business Analytics R Programming Guide, [Hierarchical cluster analysis](https://uc-r.github.io/hc_clustering).
 7. J. Frost, [Principal component analysis guide](https://statisticsbyjim.com/basics/principal-component-analysis/), Statistics By Jim.
 8. IPCC, [*Climate Change 2021: The Physical Science Basis*, Summary for Policymakers](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/), statement A.1.2.
-9. R. Böhm, P. D. Jones, J. Hiebl, D. Frank, M. Brunetti and M. Maugeri, ["The early instrumental warm-bias: a solution for long central European temperature series 1760–2007"](https://ueaeprints.uea.ac.uk/31343/), *Climatic Change*, 101, 41–67, 2010.
+9. R. Böhm, P. D. Jones, J. Hiebl, D. Frank, M. Brunetti and M. Maugeri, ["The early instrumental warm-bias: a solution for long central European temperature series 1760–2007"](https://ueaeprints.uea.ac.uk/31343/), *Climatic Change*, 101, 41–67, 2010. [doi:10.1007/s10584-009-9649-4](https://doi.org/10.1007/s10584-009-9649-4)
 
 ---
 
