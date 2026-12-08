@@ -154,7 +154,7 @@ Our results slide described three groups of decades: pre-1950 cooler, 1950–199
 
 ## Looking again
 
-*This section is my re-analysis, made after the course. Everything in it can be re-run from the decade table with `analysis/reanalysis.R` and `analysis/make_figures.py`.*
+*This section is my re-analysis, made after the course. Everything in it can be re-run from the decade table with `analysis/reanalysis.R`.*
 
 ### 1 The PCA is right, but its first axis measures warmth, not seasons
 
@@ -264,10 +264,9 @@ The course came with a checklist for the slides: file name, page numbers on ever
 
 ```
 Rscript analysis/reanalysis.R       # PCA, clusterings and trends  ->  data/*.csv
-python analysis/make_figures.py     # figures 12 to 15             ->  figures/*.svg
 ```
 
-Run both from the repository root. The R script needs FactoMineR (`install.packages("FactoMineR")`); the Python script needs only the standard library. I used R 4.5.2.
+Run it from the repository root. It needs FactoMineR (`install.packages("FactoMineR")`). I used R 4.5.2.
 
 The course's `Temperature.csv` is not included; it was course material. `data/decade_means.csv` is our decade table, typed from our R output (Figure 4) and checked against the standardised table on slide 30: the recomputed z-scores match to within 0.0002.
 
@@ -276,8 +275,7 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 ```
 ├── README.md
 ├── analysis/
-│   ├── reanalysis.R          PCA, clusterings with and without the decade, trends
-│   └── make_figures.py       draws figures/*.svg from the CSV files
+│   └── reanalysis.R          PCA, clusterings with and without the decade, trends
 ├── data/
 │   ├── decade_means.csv      23 decades × 12 months, °C: the input
 │   ├── decade_anomalies.csv  each decade-month minus that month's 1781–2010 mean
@@ -302,4 +300,4 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 
 ---
 
-*Team project by Nirav Prajapati, Ashikur Rahaman and Dhiman Chandra Sarker for Prof. Pierre Loslever's statistics course at INSA Hauts-de-France. The section "Looking again", the figures in `figures/`, the scripts and this write-up were added later by Ashikur Rahaman.*
+*Team project by Nirav Prajapati, Ashikur Rahaman and Dhiman Chandra Sarker for Prof. Pierre Loslever's statistics course at INSA Hauts-de-France. The section "Looking again", the figures in `figures/`, the R script and this write-up were added later by Ashikur Rahaman.*
