@@ -156,7 +156,7 @@ Our results slide described three groups of decades: pre-1950 cooler, 1950–199
 
 ## Looking again
 
-*This section is my re-analysis, made after the course, from the decade table in `data/decade_means.csv`.*
+*This section is my re-analysis, made after the course, from our decade table (Figure 4).*
 
 ### 1 The PCA is right, but its first axis measures warmth, not seasons
 
@@ -190,7 +190,7 @@ Two more things made our groups unreliable:
 
 ![Seven ways of splitting the decades into three groups](figures/cluster_comparison.svg)
 
-*Figure 13. Every grouping in our deck and three re-runs without the year, side by side. In each row, the three groups are coloured by their mean temperature. The data are in `data/decade_results.csv`.*
+*Figure 13. Every grouping in our deck and three re-runs without the year, side by side. In each row, the three groups are coloured by their mean temperature.*
 
 Re-run on the twelve months only, the three methods agree on one thing: **1791–1800, 1801–1810, 1991–2000 and 2001–2010 form the warm group**; k-means adds 1941–1950 and 1981–1990. Below that they disagree. Complete linkage and k-means set apart the two mild-winter decades, 1911–1920 and 1971–1980, while Ward makes a middle group of six decades spread between 1821 and 1990.
 
@@ -254,22 +254,6 @@ For scale: the IPCC puts the rise in *global* surface temperature between 1850�
 *Figure 16. Our Gantt chart, organised as plan, do, check, act: planning on 16 February, the method stage by stage in the second half of February, the temperature data stage by stage in the first week of March, checks along the way, and the final deck and defence on 9 March.*
 
 The course came with a checklist for the slides: file name, page numbers on every slide, a summary and objectives, the font and size, R code in blue, a Gantt chart, references, a conclusion with perspectives, and a signed declaration in red. We shared these tasks out among the three of us. In our closing slides we listed what the project taught us: the five-stage method, PCA and clustering on real data, R itself, and organising the work as a team. We also compared the project format with lectures and exams: the project gave more practice with real data and with teamwork, where lectures and exams focus on theory.
-
-## Files
-
-The course's `Temperature.csv` is not included; it was course material. `data/decade_means.csv` is our decade table, typed from our R output (Figure 4) and checked against the standardised table on slide 30: the recomputed z-scores match to within 0.0002.
-
-```
-├── README.md
-├── data/
-│   ├── decade_means.csv      23 decades × 12 months, °C: the input
-│   ├── decade_anomalies.csv  each decade-month minus that month's 1781–2010 mean
-│   ├── decade_results.csv    per decade: annual mean, PCA scores and the seven groupings
-│   ├── pca_eigenvalues.csv   variance carried by each component
-│   └── pca_months.csv        correlation of each month with Dim 1 and Dim 2
-├── figures/                  figures 12 to 15
-└── images/                   plots and R output from our slides
-```
 
 ## References
 
