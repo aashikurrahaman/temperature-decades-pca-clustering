@@ -253,24 +253,9 @@ For scale: the IPCC puts the rise in *global* surface temperature between 1850�
 
 The course came with a checklist for the slides: file name, page numbers on every slide, a summary and objectives, the font and size, R code in blue, a Gantt chart, references, a conclusion with perspectives, and a signed declaration in red. We shared these tasks out among the three of us. In our closing slides we listed what the project taught us: the five-stage method, PCA and clustering on real data, R itself, and organising the work as a team. We also compared the project format with lectures and exams: the project gave more practice with real data and with teamwork, where lectures and exams focus on theory.
 
-## What I would do next
-
-1. **Work with the 230 yearly values** instead of 23 decade means: a trend test that allows for one year resembling the next, and a change-point analysis to date when the warming begins.
-2. **Use `dcly`.** It is in the file so that a winter can run from December to February across the turn of the year, but we never used it. Seasonal means would show the mild-winter decades more directly than Dim 2 does.
-3. **Find out where the record comes from**, whether it has been homogenised, and how it compares with a regional series.
-4. **Cluster with care:** leave identifiers out of the input, set a seed and use many starts for k-means (`nstart = 50`), and check that the groups survive a change of method before interpreting them.
-
-## Reproduce
-
-```
-Rscript analysis/reanalysis.R       # PCA, clusterings and trends  ->  data/*.csv
-```
-
-Run it from the repository root. It needs FactoMineR (`install.packages("FactoMineR")`). I used R 4.5.2.
+## Files
 
 The course's `Temperature.csv` is not included; it was course material. `data/decade_means.csv` is our decade table, typed from our R output (Figure 4) and checked against the standardised table on slide 30: the recomputed z-scores match to within 0.0002.
-
-## Files
 
 ```
 ├── README.md
