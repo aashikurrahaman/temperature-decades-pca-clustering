@@ -156,7 +156,7 @@ Our results slide described three groups of decades: pre-1950 cooler, 1950–199
 
 ## Looking again
 
-*This section is my re-analysis, made after the course. Everything in it can be re-run from the decade table with `analysis/reanalysis.R`.*
+*This section is my re-analysis, made after the course, from the decade table in `data/decade_means.csv`.*
 
 ### 1 The PCA is right, but its first axis measures warmth, not seasons
 
@@ -261,8 +261,6 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 
 ```
 ├── README.md
-├── analysis/
-│   └── reanalysis.R          PCA, clusterings with and without the decade, trends
 ├── data/
 │   ├── decade_means.csv      23 decades × 12 months, °C: the input
 │   ├── decade_anomalies.csv  each decade-month minus that month's 1781–2010 mean
