@@ -14,15 +14,17 @@ This page tells that story with the plots we made in R. It also adds a re-analys
 | **Software** | R, with FactoMineR for the PCA and the cluster package for the cluster plot |
 | **Data** | `Temperature.csv` from the course: monthly mean temperatures, 1781 to 2010 |
 
-## In short
+## The short answer
 
-- **What we did:** averaged the 230 years into a table of 23 decades × 12 months, then analysed that table with a PCA and with clustering.
-- **What we concluded then:** three groups of decades, "pre-1950 cooler, 1950–1990 intermediate, post-1990 warmer", and a clear yes to global warming.
-- **What still holds:** the 1990s and the 2000s are the two warmest decades in 230 years. 2001–2010 averages 7.54 °C: 1.58 °C above 1851–1900 and 0.6 °C above any decade before 1990. All twelve months warmed.
-- **What I would correct** (new on this page):
-  1. The first PCA axis is not a contrast between cold and warm months. It measures how warm a decade was overall (r = 0.98 with its annual mean).
-  2. The decade's year went into the clustering as a 13th variable. Without it, the stable warm group pairs **1791–1810 with 1991–2010**, and no clustering shows the three-period story we told.
-  3. A straight line through all 230 years is a weak summary (+0.28 ± 0.14 °C per century). The record cools through the 1800s and warms through the 1900s, by +1.24 ± 0.27 °C per century.
+**Is it getting warmer?** Yes. The 1990s and the 2000s are the two warmest decades in 230 years. 2001–2010 averages 7.54 °C: 1.58 °C above 1851–1900 and 0.6 °C above any decade before 1990. All twelve months warmed.
+
+**How did we get there?** We averaged the 230 years into a table of 23 decades × 12 months and analysed it with a PCA and with clustering. Our slides concluded that the decades form three groups, "pre-1950 cooler, 1950–1990 intermediate, post-1990 warmer".
+
+**What does not hold up?** Three parts of that analysis, each explained in [Looking again](#looking-again):
+
+1. The first PCA axis is not a contrast between cold and warm months. It measures how warm a decade was overall (r = 0.98 with its annual mean).
+2. The decade's year went into the clustering as a 13th variable. Without it, the stable warm group pairs **1791–1810 with 1991–2010**, and no clustering shows the three-period story we told.
+3. A straight line through all 230 years is a weak summary (+0.28 ± 0.14 °C per century). The record cools through the 1800s and warms through the 1900s, by +1.24 ± 0.27 °C per century.
 
 ## The question and the data
 
@@ -253,7 +255,7 @@ For scale: the IPCC puts the rise in *global* surface temperature between 1850�
 
 The course came with a checklist for the slides: file name, page numbers on every slide, a summary and objectives, the font and size, R code in blue, a Gantt chart, references, a conclusion with perspectives, and a signed declaration in red. We shared these tasks out among the three of us. In our closing slides we listed what the project taught us: the five-stage method, PCA and clustering on real data, R itself, and organising the work as a team. We also compared the project format with lectures and exams: the project gave more practice with real data and with teamwork, where lectures and exams focus on theory.
 
-## Files
+## Data and code
 
 The course's `Temperature.csv` is not included; it was course material. `data/decade_means.csv` is our decade table, typed from our R output (Figure 4) and checked against the standardised table on slide 30: the recomputed z-scores match to within 0.0002.
 
@@ -271,7 +273,7 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 └── images/                   plots and R output from our slides
 ```
 
-## References
+## Cited works
 
 1. P. Loslever, *Statistics lecture notes* (S&S_4e), INSA Hauts-de-France, 2025. Course material.
 2. P. Loslever, *R tutorial* (Tutoriel_R_h), INSA Hauts-de-France, 2025. Course material.
