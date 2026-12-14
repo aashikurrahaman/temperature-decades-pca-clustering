@@ -14,7 +14,7 @@ This page tells that story with the plots we made in R. It also adds a re-analys
 | **Software** | R, with FactoMineR for the PCA and the cluster package for the cluster plot |
 | **Data** | `Temperature.csv` from the course: monthly mean temperatures, 1781 to 2010 |
 
-## The short answer
+## Summary
 
 **Is it getting warmer?** Yes. The 1990s and the 2000s are the two warmest decades in 230 years. 2001–2010 averages 7.54 °C: 1.58 °C above 1851–1900 and 0.6 °C above any decade before 1990. All twelve months warmed.
 
@@ -26,7 +26,7 @@ This page tells that story with the plots we made in R. It also adds a re-analys
 2. The decade's year went into the clustering as a 13th variable. Without it, the stable warm group pairs **1791–1810 with 1991–2010**, and no clustering shows the three-period story we told.
 3. A straight line through all 230 years is a weak summary (+0.28 ± 0.14 °C per century). The record cools through the 1800s and warms through the 1900s, by +1.24 ± 0.27 °C per century.
 
-## The question and the data
+## Overview of the Temperature Dataset
 
 `Temperature.csv` has one row per year and 15 columns: the year, `dcly`, the twelve months and `Tyear`. Temperatures are in °C with one decimal.
 
@@ -36,7 +36,7 @@ This page tells that story with the plots we made in R. It also adds a re-analys
 
 The course material does not say where the record comes from: one weather station, or an average over a region. That matters for the conclusion, and I come back to it at the end.
 
-## Part 1: the five-stage method
+## The 5-Stages Methodology
 
 The method comes from the course notes [1, 2]. Our first defence (deck dated 1 March 2026) presented the method itself on small examples, among them a table of ten cars (driving environment, speed, load, fuel consumption and noise). The final deck (9 March 2026) summarised the method and applied it to the temperatures.
 
@@ -87,7 +87,7 @@ For the clustering we used 15 individuals and five variables (y1 = 1 to 15, y2 =
 
 </details>
 
-## Part 2: the temperature record, stage by stage
+## Applying the 5 stages to the temperature data
 
 ### Stages 1 to 3: from 230 years to 23 decades
 
@@ -121,7 +121,7 @@ We built a table of medians the same way and compared the two.
 
 Before the PCA, each month was standardised (stage 2): every column of the table then has mean 0 and standard deviation 1.
 
-### Stage 4: principal component analysis
+### Stage 4 – Analyzing data table using PCA
 
 ![Correlation circle of the PCA](images/pca_correlation_circle.png)
 
@@ -133,7 +133,7 @@ On the slide, we read Dim 1 as "the temperature gradient between cold and warm m
 
 *Figure 8. Our map of the decades, coloured by a clustering into three groups. 2001–2010 sits far to the right; 1911–1920 and 1971–1980 at the bottom. As I found later, this map is not the PCA of Figure 7 (see "Looking again").*
 
-### Stage 4: clustering
+### Stage 4 – Analyzing data table using HC
 
 ![Cluster plot](images/cluster_plot.png)
 
@@ -143,7 +143,7 @@ On the slide, we read Dim 1 as "the temperature gradient between cold and warm m
 
 *Figure 10. Our dendrogram, cut into three groups: red, 1791–1810 with 1991–2010; blue, eight decades from 1781–1790 to 1931–1940; green, the other eleven. The caption under the tree reads `hclust (*, "complete")`.*
 
-### Stage 5: what we told a non-specialist
+### Stage 5 – Key Results
 
 <p align="center">
   <img src="images/seasonal_curves.png" width="56%" alt="One curve per decade through the twelve months">
@@ -247,7 +247,7 @@ For scale: the IPCC puts the rise in *global* surface temperature between 1850�
 | 39 | Box plot titled "Temperature Variation by Decade" | One box per month, each holding the 23 decade means |
 | 41 | The recent decades are significantly warmer | They are clearly warmer (2001–2010 is 1.58 °C above 1851–1900), but no test was run |
 
-## How we worked
+## What We Learned
 
 ![Gantt chart of the project](images/gantt.png)
 
@@ -255,7 +255,7 @@ For scale: the IPCC puts the rise in *global* surface temperature between 1850�
 
 The course came with a checklist for the slides: file name, page numbers on every slide, a summary and objectives, the font and size, R code in blue, a Gantt chart, references, a conclusion with perspectives, and a signed declaration in red. We shared these tasks out among the three of us. In our closing slides we listed what the project taught us: the five-stage method, PCA and clustering on real data, R itself, and organising the work as a team. We also compared the project format with lectures and exams: the project gave more practice with real data and with teamwork, where lectures and exams focus on theory.
 
-## Data and code
+## Files
 
 The course's `Temperature.csv` is not included; it was course material. `data/decade_means.csv` is our decade table, typed from our R output (Figure 4) and checked against the standardised table on slide 30: the recomputed z-scores match to within 0.0002.
 
@@ -273,7 +273,7 @@ The course's `Temperature.csv` is not included; it was course material. `data/de
 └── images/                   plots and R output from our slides
 ```
 
-## Cited works
+## References
 
 1. P. Loslever, *Statistics lecture notes* (S&S_4e), INSA Hauts-de-France, 2025. Course material.
 2. P. Loslever, *R tutorial* (Tutoriel_R_h), INSA Hauts-de-France, 2025. Course material.
